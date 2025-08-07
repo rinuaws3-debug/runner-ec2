@@ -1,0 +1,9 @@
+name: Test Runner
+on: [push]
+
+jobs:
+  test:
+    runs-on: self-hosted
+    steps:
+      - name: Print Hello
+        run: echo "Hello from EC2 runner!"
